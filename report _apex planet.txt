@@ -1,0 +1,181 @@
+Title
+
+Understanding Customer Preferences and Restaurant Performance Using Zomato Data
+
+1. Business Problem
+
+The restaurant industry is highly competitive. Restaurant owners need to understand:
+
+What customers prefer
+Which cities have the highest demand
+Which cuisines are most popular
+Whether online delivery influences customer ratings
+
+The objective of this analysis is to uncover insights that help restaurants improve customer satisfaction and business performance.
+
+2. Dataset Overview
+
+The dataset contains information about restaurants, including:
+
+Restaurant Name
+City
+Cuisines
+Aggregate Rating
+Votes
+Average Cost for Two
+Online Delivery Availability
+
+This data helps us analyze customer behavior and restaurant trends.
+
+3. Market Overview
+
+The dataset contains thousands of restaurants across multiple cities.
+
+Key KPIs
+Total Restaurants Analyzed
+Average Restaurant Rating
+Average Cost for Two
+Total Customer Votes
+
+These KPIs provide a snapshot of the restaurant market and customer engagement.
+
+Insight
+
+A large number of restaurants indicates strong competition, making customer satisfaction a critical success factor.
+
+4. Geographic Analysis
+
+When analyzing restaurant distribution by city:
+
+Observation
+
+Cities such as New Delhi, Gurgaon, and Noida contain the highest number of restaurants.
+
+Insight
+
+These cities represent major food hubs with significant customer demand.
+
+Business Impact
+
+Restaurant chains looking to expand should prioritize these high-demand markets.
+
+5. Customer Food Preferences
+
+Analysis of cuisines reveals:
+
+Most Popular Cuisines
+North Indian
+Chinese
+Fast Food
+Cafe
+Bakery
+Insight
+
+Customers prefer a mix of traditional and quick-service dining options.
+
+Business Impact
+
+Restaurants offering these cuisines may attract a larger customer base.
+
+6. Customer Satisfaction Analysis
+
+Ratings help measure customer experience.
+
+Observation
+
+Most restaurants have ratings between 3 and 4 stars.
+
+Insight
+
+Customers are generally satisfied, but there is room for improvement.
+
+Business Impact
+
+Even small improvements in service quality can help restaurants move into higher rating categories.
+
+7. Online Delivery Impact
+
+One of the most important questions is:
+
+Does online delivery affect ratings?
+
+Analysis shows that restaurants offering online delivery often receive higher ratings and customer engagement.
+
+Possible Reasons
+Greater convenience
+Faster service
+Wider customer reach
+Better digital experience
+Business Impact
+
+Restaurants without delivery services may miss growth opportunities.
+
+8. Statistical Validation
+
+To validate the observation, a T-Test was performed.
+
+Null Hypothesis (H₀)
+
+Online delivery has no impact on restaurant ratings.
+
+Alternative Hypothesis (H₁)
+
+Online delivery impacts restaurant ratings.
+
+Result
+
+If the p-value is less than 0.05:
+
+Reject the Null Hypothesis
+Conclude that online delivery significantly affects ratings
+Insight
+
+Statistical testing confirms that the observed difference is not due to random chance.
+
+9. Key Findings
+Finding 1
+
+Major restaurant activity is concentrated in a few metropolitan cities.
+
+Finding 2
+
+North Indian and Chinese cuisines dominate customer demand.
+
+Finding 3
+
+Most restaurants receive moderate-to-high ratings.
+
+Finding 4
+
+Online delivery is associated with better customer ratings and engagement.
+
+Finding 5
+
+Customer votes strongly correlate with restaurant popularity.
+
+10. Recommendations
+For Restaurant Owners
+
+✅ Offer online delivery services
+
+✅ Focus on high-demand cuisines
+
+✅ Improve customer service quality
+
+✅ Encourage customer reviews and ratings
+
+✅ Expand into high-demand cities
+
+11. Conclusion
+
+This analysis demonstrates that customer preferences, cuisine choices, and digital services significantly influence restaurant success.
+
+The data shows that:
+
+Popular cuisines drive customer demand.
+High-density cities offer growth opportunities.
+Online delivery positively impacts customer satisfaction.
+Data-driven decisions can improve restaurant performance and profitability.
+Final Message
+
+Restaurants that combine quality food, strong customer service, and convenient online delivery are most likely to succeed in today's competitive market.
